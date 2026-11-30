@@ -16,6 +16,10 @@
   <a href="https://github.com/HasanKoparan/weather-app/issues">Report a bug</a>
 </p>
 
+<p align="center">
+  <img src="demo.gif" alt="Weather App demo" width="600" />
+</p>
+
 ---
 
 ## Features
@@ -69,7 +73,7 @@ weather-app/
    git clone https://github.com/HasanKoparan/weather-app.git
    ```
 2. Open the folder in VS Code.
-3. Start it with the **Live Server** extension (right click `index.html` → *Open with Live Server*).
+3. Start it with the **Live Server** extension (right click `index.html` → _Open with Live Server_).
 
 To edit the styles, change `style.scss` and compile it with the **Live Sass Compiler** extension.
 
